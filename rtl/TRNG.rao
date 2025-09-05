@@ -1,0 +1,289 @@
+<?xml version="1" encoding="UTF-8"?>
+<GAO_CONFIG>
+    <Version>3.0</Version>
+    <Mode>Standard</Mode>
+    <AoCore index="0" sample_clock="trng1/clk" trig_type="0" storage_depth="1024" window_num="1" capture_amount="1024" implementation="0" trigger_pos="0" module_name="uart" force_trigger_by_falling_edge="false" capture_init_data_enabled="false">
+        <SignalList>
+            <Bus capture_enable="true" name="valid[7:0]">
+                <Signal>valid[7]</Signal>
+                <Signal>valid[6]</Signal>
+                <Signal>valid[5]</Signal>
+                <Signal>valid[4]</Signal>
+                <Signal>valid[3]</Signal>
+                <Signal>valid[2]</Signal>
+                <Signal>valid[1]</Signal>
+                <Signal>valid[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="trng1/rnd_word[63:0]">
+                <Signal>trng1/rnd_word[63]</Signal>
+                <Signal>trng1/rnd_word[62]</Signal>
+                <Signal>trng1/rnd_word[61]</Signal>
+                <Signal>trng1/rnd_word[60]</Signal>
+                <Signal>trng1/rnd_word[59]</Signal>
+                <Signal>trng1/rnd_word[58]</Signal>
+                <Signal>trng1/rnd_word[57]</Signal>
+                <Signal>trng1/rnd_word[56]</Signal>
+                <Signal>trng1/rnd_word[55]</Signal>
+                <Signal>trng1/rnd_word[54]</Signal>
+                <Signal>trng1/rnd_word[53]</Signal>
+                <Signal>trng1/rnd_word[52]</Signal>
+                <Signal>trng1/rnd_word[51]</Signal>
+                <Signal>trng1/rnd_word[50]</Signal>
+                <Signal>trng1/rnd_word[49]</Signal>
+                <Signal>trng1/rnd_word[48]</Signal>
+                <Signal>trng1/rnd_word[47]</Signal>
+                <Signal>trng1/rnd_word[46]</Signal>
+                <Signal>trng1/rnd_word[45]</Signal>
+                <Signal>trng1/rnd_word[44]</Signal>
+                <Signal>trng1/rnd_word[43]</Signal>
+                <Signal>trng1/rnd_word[42]</Signal>
+                <Signal>trng1/rnd_word[41]</Signal>
+                <Signal>trng1/rnd_word[40]</Signal>
+                <Signal>trng1/rnd_word[39]</Signal>
+                <Signal>trng1/rnd_word[38]</Signal>
+                <Signal>trng1/rnd_word[37]</Signal>
+                <Signal>trng1/rnd_word[36]</Signal>
+                <Signal>trng1/rnd_word[35]</Signal>
+                <Signal>trng1/rnd_word[34]</Signal>
+                <Signal>trng1/rnd_word[33]</Signal>
+                <Signal>trng1/rnd_word[32]</Signal>
+                <Signal>trng1/rnd_word[31]</Signal>
+                <Signal>trng1/rnd_word[30]</Signal>
+                <Signal>trng1/rnd_word[29]</Signal>
+                <Signal>trng1/rnd_word[28]</Signal>
+                <Signal>trng1/rnd_word[27]</Signal>
+                <Signal>trng1/rnd_word[26]</Signal>
+                <Signal>trng1/rnd_word[25]</Signal>
+                <Signal>trng1/rnd_word[24]</Signal>
+                <Signal>trng1/rnd_word[23]</Signal>
+                <Signal>trng1/rnd_word[22]</Signal>
+                <Signal>trng1/rnd_word[21]</Signal>
+                <Signal>trng1/rnd_word[20]</Signal>
+                <Signal>trng1/rnd_word[19]</Signal>
+                <Signal>trng1/rnd_word[18]</Signal>
+                <Signal>trng1/rnd_word[17]</Signal>
+                <Signal>trng1/rnd_word[16]</Signal>
+                <Signal>trng1/rnd_word[15]</Signal>
+                <Signal>trng1/rnd_word[14]</Signal>
+                <Signal>trng1/rnd_word[13]</Signal>
+                <Signal>trng1/rnd_word[12]</Signal>
+                <Signal>trng1/rnd_word[11]</Signal>
+                <Signal>trng1/rnd_word[10]</Signal>
+                <Signal>trng1/rnd_word[9]</Signal>
+                <Signal>trng1/rnd_word[8]</Signal>
+                <Signal>trng1/rnd_word[7]</Signal>
+                <Signal>trng1/rnd_word[6]</Signal>
+                <Signal>trng1/rnd_word[5]</Signal>
+                <Signal>trng1/rnd_word[4]</Signal>
+                <Signal>trng1/rnd_word[3]</Signal>
+                <Signal>trng1/rnd_word[2]</Signal>
+                <Signal>trng1/rnd_word[1]</Signal>
+                <Signal>trng1/rnd_word[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[15][7:0]">
+                <Signal>testMemory[15][7]</Signal>
+                <Signal>testMemory[15][6]</Signal>
+                <Signal>testMemory[15][5]</Signal>
+                <Signal>testMemory[15][4]</Signal>
+                <Signal>testMemory[15][3]</Signal>
+                <Signal>testMemory[15][2]</Signal>
+                <Signal>testMemory[15][1]</Signal>
+                <Signal>testMemory[15][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[14][7:0]">
+                <Signal>testMemory[14][7]</Signal>
+                <Signal>testMemory[14][6]</Signal>
+                <Signal>testMemory[14][5]</Signal>
+                <Signal>testMemory[14][4]</Signal>
+                <Signal>testMemory[14][3]</Signal>
+                <Signal>testMemory[14][2]</Signal>
+                <Signal>testMemory[14][1]</Signal>
+                <Signal>testMemory[14][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[13][7:0]">
+                <Signal>testMemory[13][7]</Signal>
+                <Signal>testMemory[13][6]</Signal>
+                <Signal>testMemory[13][5]</Signal>
+                <Signal>testMemory[13][4]</Signal>
+                <Signal>testMemory[13][3]</Signal>
+                <Signal>testMemory[13][2]</Signal>
+                <Signal>testMemory[13][1]</Signal>
+                <Signal>testMemory[13][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[12][7:0]">
+                <Signal>testMemory[12][7]</Signal>
+                <Signal>testMemory[12][6]</Signal>
+                <Signal>testMemory[12][5]</Signal>
+                <Signal>testMemory[12][4]</Signal>
+                <Signal>testMemory[12][3]</Signal>
+                <Signal>testMemory[12][2]</Signal>
+                <Signal>testMemory[12][1]</Signal>
+                <Signal>testMemory[12][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[11][7:0]">
+                <Signal>testMemory[11][7]</Signal>
+                <Signal>testMemory[11][6]</Signal>
+                <Signal>testMemory[11][5]</Signal>
+                <Signal>testMemory[11][4]</Signal>
+                <Signal>testMemory[11][3]</Signal>
+                <Signal>testMemory[11][2]</Signal>
+                <Signal>testMemory[11][1]</Signal>
+                <Signal>testMemory[11][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[10][7:0]">
+                <Signal>testMemory[10][7]</Signal>
+                <Signal>testMemory[10][6]</Signal>
+                <Signal>testMemory[10][5]</Signal>
+                <Signal>testMemory[10][4]</Signal>
+                <Signal>testMemory[10][3]</Signal>
+                <Signal>testMemory[10][2]</Signal>
+                <Signal>testMemory[10][1]</Signal>
+                <Signal>testMemory[10][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[9][7:0]">
+                <Signal>testMemory[9][7]</Signal>
+                <Signal>testMemory[9][6]</Signal>
+                <Signal>testMemory[9][5]</Signal>
+                <Signal>testMemory[9][4]</Signal>
+                <Signal>testMemory[9][3]</Signal>
+                <Signal>testMemory[9][2]</Signal>
+                <Signal>testMemory[9][1]</Signal>
+                <Signal>testMemory[9][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[8][7:0]">
+                <Signal>testMemory[8][7]</Signal>
+                <Signal>testMemory[8][6]</Signal>
+                <Signal>testMemory[8][5]</Signal>
+                <Signal>testMemory[8][4]</Signal>
+                <Signal>testMemory[8][3]</Signal>
+                <Signal>testMemory[8][2]</Signal>
+                <Signal>testMemory[8][1]</Signal>
+                <Signal>testMemory[8][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[7][7:0]">
+                <Signal>testMemory[7][7]</Signal>
+                <Signal>testMemory[7][6]</Signal>
+                <Signal>testMemory[7][5]</Signal>
+                <Signal>testMemory[7][4]</Signal>
+                <Signal>testMemory[7][3]</Signal>
+                <Signal>testMemory[7][2]</Signal>
+                <Signal>testMemory[7][1]</Signal>
+                <Signal>testMemory[7][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[6][7:0]">
+                <Signal>testMemory[6][7]</Signal>
+                <Signal>testMemory[6][6]</Signal>
+                <Signal>testMemory[6][5]</Signal>
+                <Signal>testMemory[6][4]</Signal>
+                <Signal>testMemory[6][3]</Signal>
+                <Signal>testMemory[6][2]</Signal>
+                <Signal>testMemory[6][1]</Signal>
+                <Signal>testMemory[6][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[5][7:0]">
+                <Signal>testMemory[5][7]</Signal>
+                <Signal>testMemory[5][6]</Signal>
+                <Signal>testMemory[5][5]</Signal>
+                <Signal>testMemory[5][4]</Signal>
+                <Signal>testMemory[5][3]</Signal>
+                <Signal>testMemory[5][2]</Signal>
+                <Signal>testMemory[5][1]</Signal>
+                <Signal>testMemory[5][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[4][7:0]">
+                <Signal>testMemory[4][7]</Signal>
+                <Signal>testMemory[4][6]</Signal>
+                <Signal>testMemory[4][5]</Signal>
+                <Signal>testMemory[4][4]</Signal>
+                <Signal>testMemory[4][3]</Signal>
+                <Signal>testMemory[4][2]</Signal>
+                <Signal>testMemory[4][1]</Signal>
+                <Signal>testMemory[4][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[3][7:0]">
+                <Signal>testMemory[3][7]</Signal>
+                <Signal>testMemory[3][6]</Signal>
+                <Signal>testMemory[3][5]</Signal>
+                <Signal>testMemory[3][4]</Signal>
+                <Signal>testMemory[3][3]</Signal>
+                <Signal>testMemory[3][2]</Signal>
+                <Signal>testMemory[3][1]</Signal>
+                <Signal>testMemory[3][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[2][7:0]">
+                <Signal>testMemory[2][7]</Signal>
+                <Signal>testMemory[2][6]</Signal>
+                <Signal>testMemory[2][5]</Signal>
+                <Signal>testMemory[2][4]</Signal>
+                <Signal>testMemory[2][3]</Signal>
+                <Signal>testMemory[2][2]</Signal>
+                <Signal>testMemory[2][1]</Signal>
+                <Signal>testMemory[2][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[1][7:0]">
+                <Signal>testMemory[1][7]</Signal>
+                <Signal>testMemory[1][6]</Signal>
+                <Signal>testMemory[1][5]</Signal>
+                <Signal>testMemory[1][4]</Signal>
+                <Signal>testMemory[1][3]</Signal>
+                <Signal>testMemory[1][2]</Signal>
+                <Signal>testMemory[1][1]</Signal>
+                <Signal>testMemory[1][0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="testMemory[0][7:0]">
+                <Signal>testMemory[0][7]</Signal>
+                <Signal>testMemory[0][6]</Signal>
+                <Signal>testMemory[0][5]</Signal>
+                <Signal>testMemory[0][4]</Signal>
+                <Signal>testMemory[0][3]</Signal>
+                <Signal>testMemory[0][2]</Signal>
+                <Signal>testMemory[0][1]</Signal>
+                <Signal>testMemory[0][0]</Signal>
+            </Bus>
+        </SignalList>
+        <Triggers>
+            <Trigger index="0">
+                <SignalList>
+                    <Signal>btn1</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="1"/>
+            <Trigger index="2"/>
+            <Trigger index="3"/>
+            <Trigger index="4"/>
+            <Trigger index="5"/>
+            <Trigger index="6"/>
+            <Trigger index="7"/>
+            <Trigger index="8"/>
+            <Trigger index="9"/>
+            <Trigger index="10"/>
+            <Trigger index="11"/>
+            <Trigger index="12"/>
+            <Trigger index="13"/>
+            <Trigger index="14"/>
+            <Trigger index="15"/>
+        </Triggers>
+        <MatchUnits>
+            <MatchUnit index="0" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="0" value1="0" trigger="0"/>
+            <MatchUnit index="1" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="2" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="3" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="4" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="5" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="6" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="7" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="8" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="9" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="10" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="11" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="12" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="13" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="14" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="15" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+        </MatchUnits>
+        <Expressions type="Static">
+            <Expression>M0</Expression>
+        </Expressions>
+    </AoCore>
+    <GAO_ID>1101110010100111</GAO_ID>
+</GAO_CONFIG>
